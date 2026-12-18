@@ -30,6 +30,9 @@ Then open one of these in Chrome:
 The reel plays by itself and loops every 20 seconds.
 Add `&q=medium` or `&q=low` to the link if your laptop is slow, for example `http://localhost:5173/?reel&code&q=medium`.
 
+## Deploy to GitHub Pages
+Pushes to `main` are built and deployed automatically to [the GitHub Pages site](https://aarurohan.github.io/sory/).
+
 ## Make it yours ✏️
 | What to change | Where |
 |---|---|
